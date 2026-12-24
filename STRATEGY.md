@@ -24,3 +24,5 @@ Deterministic pure-TypeScript rasterizer (own ellipse/polygon/bézier/ring/arc
 helpers, hand-rolled PNG encoder with CRC32 + zlib), rendered at 2× and
 box-downsampled so edges stay clean. Bold flat cartoon shapes, limited warm
 palette, no randomness — same bytes every run, comfortably under 1 MiB.
+
+Validated locally before submission.
